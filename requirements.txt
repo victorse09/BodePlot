@@ -1,0 +1,23 @@
+# ============================================================
+# Bode Plot v1.0 — Dependencias Python
+# ============================================================
+
+# --- Interfaz Gráfica ---
+PyQt6>=6.5
+
+# --- Comunicación con Instrumentos ---
+pyserial>=3.5
+pyvisa>=1.14
+pyvisa-py>=0.7
+pyusb>=1.2
+
+# --- Cálculo y Procesamiento ---
+numpy>=1.24
+scipy>=1.10
+
+# --- Visualización ---
+matplotlib>=3.7
+
+# --- Utilidades ---
+zeroconf>=0.131
+psutil>=5.9
